@@ -60,3 +60,7 @@ This repository contains the capstone project for predicting customer sentiment 
    git clone https://github.com/your-username/customer-sentiment-model.git
 pip install -r requirements.txt
 jupyter notebook notebooks/Customer_Sentiment_Model.ipynb
+
+---
+
+👉 Next step: let’s draft your **requirements.txt** file so this section works properly. Do you want me to generate a ready‑to‑use list of dependencies (scikit‑learn, shap, lime, matplotlib, pandas, numpy) for you?
